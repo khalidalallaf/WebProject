@@ -23,46 +23,27 @@
 
     <h1>Interactive Tools</h1>
     <div id="Intro">
-      <h2>Choose a place or estimate a simple trip budget</h2>
-      <p>These tools are here for quick planning. The questions are not a complicated test, but they may help you decide what to look at first.</p>
-      <p><a href="#DestinationQuiz">Destination quiz</a> &nbsp;|&nbsp; <a href="#Budget">Trip budget</a></p>
-    </div>
-    <hr>
-
-    <div id="DestinationQuiz">
-      <h2>Which destination suits me?</h2>
-      <form action="tools.html" method="get">
-        <fieldset>
-          <legend>Choose your favourite kind of trip</legend>
-          <p>
-            <input type="radio" id="history" name="tripType" value="history">
-            <label for="history">History and hiking</label>
-          </p>
-          <p>
-            <input type="radio" id="sea" name="tripType" value="sea">
-            <label for="sea">Swimming and the sea</label>
-          </p>
-          <p>
-            <input type="radio" id="desert" name="tripType" value="desert">
-            <label for="desert">Camping and stargazing</label>
-          </p>
-        </fieldset>
-        <br>
-        <input type="submit" value="Show my options">
-        <input type="reset" value="Clear">
-      </form>
-      <p>For the most accurate answer, compare all three in the <a href="resourceHub.html">Resource Hub</a>.</p>
+      <h2>Plan your budget, route, and packing list</h2>
+      <p>Use these three planning forms to organize your Jordan trip before you book.</p>
+      <p>
+        <a href="#Budget">Trip budget</a> &nbsp;|&nbsp;
+        <a href="#RouteBuilder">Route &amp; schedule builder</a> &nbsp;|&nbsp;
+      </p>
     </div>
     <hr>
 
     <div id="Budget">
-      <h2>Simple trip budget form</h2>
+      <h2>Trip budget estimator</h2>
       <form action="tools.html" method="get">
         <fieldset>
           <legend>Trip details</legend>
           <p>
-            Number of days:<br>
-            <input type="text" id="days" name="days">
+            Number of days (1 to 14):<br>
+            <input type="number" id="days" name="days" min="1" max="14" value="5" required>
+          </p>
+          <p>
+            Number of travellers (1 to 10):<br>
+            <input type="number" id="travellers" name="travellers" min="1" max="10" value="2" required>
           </p>
           <p>
             Main destination:<br>
@@ -70,17 +51,25 @@
               <option value="petra">Petra</option>
               <option value="aqaba">Aqaba</option>
               <option value="wadi-rum">Wadi Rum</option>
-              <option value="all-three">All three</option>
+              <option value="all-three" selected>All three</option>
             </select>
           </p>
           <p>
+            Stay style:<br>
+            <input type="radio" name="stayStyle" value="budget" checked> Budget hostel or camp<br>
+            <input type="radio" name="stayStyle" value="midrange"> Mid-range hotel<br>
+            <input type="radio" name="stayStyle" value="luxury"> Luxury resort
+          </p>
+          <p>
+            Daily spending level (Low to High):<br>
+            <input type="range" name="spendingLevel" min="1" max="5">
+          </p>
+          <p>
             Activities:<br>
-            <input type="checkbox" id="tour" name="activities" value="tour">
-            <label for="tour">Guided tour</label><br>
-            <input type="checkbox" id="transport" name="activities" value="transport">
-            <label for="transport">Private transport</label><br>
-            <input type="checkbox" id="camp" name="activities" value="camp">
-            <label for="camp">Desert camp</label>
+            <input type="checkbox" name="activities" value="tour"> Guided tour<br>
+            <input type="checkbox" name="activities" value="transport"> Private transport<br>
+            <input type="checkbox" name="activities" value="camp"> Desert camp<br>
+            <input type="checkbox" name="activities" value="diving"> Snorkelling or diving
           </p>
         </fieldset>
         <br>
@@ -88,7 +77,52 @@
         <input type="reset" value="Clear form">
       </form>
     </div>
+    <hr>
 
+    <div id="RouteBuilder">
+      <h2>Custom route &amp; schedule builder</h2>
+      <form action="tools.html" method="post">
+        <fieldset>
+          <legend>Starting point and timing</legend>
+          <p>
+            <label>
+              Starting city:<br>
+              <input list="startCities" name="startCity" required>
+            </label>
+          </p>
+          <p>
+            Arrival date:<br>
+            <input type="date" name="arrivalDate" required>
+          </p>
+          <p>
+            Preferred morning start time:<br>
+            <input type="time" name="startTime">
+          </p>
+          <p>
+            Email for your itinerary summary:<br>
+            <input type="email" name="userEmail" required>
+          </p>
+        </fieldset>
+        <br>
+        <fieldset>
+          <legend>Route preferences and documents</legend>
+
+          <p>
+            Upload your Jordan Pass or flight confirmation:<br>
+            <input type="file" name="tripDocument">
+          </p>
+          <p>
+            Extra notes or requests:<br>
+            <textarea name="routeNotes" rows="4" cols="45">Comments...</textarea>
+          </p>
+        </fieldset>
+        <br>
+        <input type="submit" value="Build my route">
+        <input type="reset" value="Reset route">
+      </form>
+    </div>
+    <hr>
+    
     <div id="footer">
       <h2>Wander Jordan</h2>
       <p>A student travel guide to three of Jordan's best destinations. Built for Web-Based Programming Course, Applied Science University.</p>
