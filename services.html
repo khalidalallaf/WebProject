@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Services</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div id="TopBar">
+      <h1>Wander Jordan</h1>
+      <hr>
+        <p>
+          <a href="index.html">Home Page</a> &nbsp;|&nbsp;
+          <a href="aboutUs.html">About Us</a> &nbsp;|&nbsp;
+          <a href="resourceHub.html">Resource Hub</a> &nbsp;|&nbsp;
+          <a href="tools.html">Interactive Tools</a> &nbsp;|&nbsp;
+          <a href="stories.html">Success Stories</a> &nbsp;|&nbsp;
+          <a href="services.html">Services &amp; Support</a> &nbsp;|&nbsp;
+          <a href="contactUs.html">Contact Us</a>
+        </p>
+        <br>
+    </div>
+
+    <h1>Services &amp; Support</h1>
+    <div id="Intro">
+      <h2>We are here to help you plan</h2>
+      <p>Wander Jordan offers free planning help for travellers visiting Petra, Aqaba and Wadi Rum. On this page you can see what we offer, how to ask for help, and where to find trusted official information.</p>
+      <p><strong>Jump to:</strong>
+        <a href="#Services">Our Services</a> &nbsp;|&nbsp;
+        <a href="#HowToRequest">How to Request Help</a> &nbsp;|&nbsp;
+        <a href="#Guides">Trusted Guides</a> &nbsp;|&nbsp;
+        <a href="#OfficialLinks">Official Links</a> &nbsp;|&nbsp;
+        <a href="#RequestForm">Request Form</a>
+      </p>
+    </div>
+    <hr>
+
+    <div id="Services">
+      <h2>Our services</h2>
+      <table border="2">
+        <tr>
+          <th>Service</th>
+          <th>What you get</th>
+          <th>How to access it</th>
+        </tr>
+        <tr>
+          <th>Itinerary help</th>
+          <td>Our team helps you divide your days between Petra, Aqaba and Wadi Rum.</td>
+          <td>Fill in the <a href="#RequestForm">request form</a> below.</td>
+        </tr>
+        <tr>
+          <th>Destination guides</th>
+          <td>Articles, videos and an infographic about each destination.</td>
+          <td>Visit the <a href="resourceHub.html">Resource Hub</a>.</td>
+        </tr>
+        <tr>
+          <th>Budget and tools</th>
+          <td>Choose your destination and a trip budget estimate.</td>
+          <td>Open the <a href="tools.html">Interactive Tools</a> page.</td>
+        </tr>
+        <tr>
+          <th>Questions and feedback</th>
+          <td>Ask us anything or tell us how to improve the website.</td>
+          <td>Go to the <a href="contactUs.html">Contact Us</a> page.</td>
+        </tr>
+      </table>
+    </div>
+    <br>
+    <hr>
+    <div id="Guides">
+      <h2>Trusted guides</h2>
+      <p>Some parts of your trip are best done with a local guide. Always choose a guide through official or well-known channels.</p>
+      <table border="2">
+        <caption>Where a guide helps</caption>
+        <tr>
+          <th>Destination</th>
+          <th>Guide type</th>
+          <th>Good to know</th>
+        </tr>
+        <tr>
+          <td>Petra</td>
+          <td>Site guide</td>
+          <td>Helps you understand the history of the Siq, the Treasury and the Monastery.</td>
+        </tr>
+        <tr>
+          <td>Aqaba</td>
+          <td>Diving instructor</td>
+          <td>Ask for a certified instructor for diving trips.</td>
+        </tr>
+        <tr>
+          <td>Wadi Rum</td>
+          <td>Bedouin guide</td>
+          <td>Jeep tours, camel rides and desert camps are led by Bedouin guides.</td>
+        </tr>
+      </table>
+    </div>
+    <hr>
+
+    <div id="OfficialLinks">
+      <h2>Official links</h2>
+      <p>For visas, entry rules, tickets and current opening hours, always check the official websites. Rules can change, so confirm before you travel.</p>
+      <ul>
+        <li><a href="https://international.visitjordan.com/" target="_blank">Visit Jordan</a>: the official tourism website of Jordan.</li>
+        <li><a href="https://www.jordanpass.jo/" target="_blank">Jordan Pass</a>: official website for the Jordan Pass.</li>
+        <li><a href="https://whc.unesco.org/en/list/326" target="_blank">UNESCO - Petra</a>: World Heritage information about Petra.</li>
+        <li><a href="https://whc.unesco.org/en/list/1377" target="_blank">UNESCO - Wadi Rum</a>: World Heritage information about Wadi Rum.</li>
+      </ul>
+    </div>
+    <hr>
+
+    <div id="RequestForm">
+      <h2>Request itinerary help</h2>
+ <form action="/action_page.php" method="get">
+        <fieldset>
+          <legend>Your Details</legend>
+          <p>
+            Full name<br>
+            <input type="text" name="fullName" required placeholder="Your name">
+          </p>
+          <p>
+            Email address<br>
+            <input type="text" name="email" required placeholder="example@email.com">
+          </p>
+        </fieldset>
+        <br>
+
+        <fieldset>
+          <legend>Your Trip</legend>
+          <p>
+            Arrival date <br>
+            <input type="date" name="arrivalDate" required>
+          </p>
+          <p>
+            Number of days <br>
+            <input type="number" name="days" min="1" max="30">
+          </p>
+          <p>
+            Number of travellers <br>
+            <input type="number" name="travellers" min="1" max="10">
+          </p>
+          <p>
+            Destinations you want to visit:<br>
+            <input type="checkbox" name="destinations" value="petra"> Petra
+            <input type="checkbox" name="destinations" value="aqaba"> Aqaba
+            <input type="checkbox" name="destinations" value="wadiRum"> Wadi Rum
+          </p>
+          <p>
+            Budget level:<br>
+            <input type="radio" name="budget" value="low"> Low
+            <input type="radio" name="budget" value="medium" checked> Medium
+            <input type="radio" name="budget" value="high"> High
+          </p>
+          <p>
+            Type of help<br>
+            <select name="helpType" required>
+              <option value="itinerary">Build my itinerary</option>
+              <option value="guides">Find a trusted guide</option>
+              <option value="entry">Visa and entry information</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+          <p>
+            Anything else we should know?<br>
+            <textarea name="notes" rows="5" cols="50"></textarea>
+          </p>
+        </fieldset>
+        <br>
+
+        <input type="submit" value="Send request">
+        <input type="reset" value="Clear form">
+      </form>
+    </div>
+    <hr>
+    <div id="footer">
+      <h3>Wander Jordan</h3>
+      <p>&copy; 2026 Wander Jordan. All rights reserved.</p>
+    </div>
+  </body>
+</html>

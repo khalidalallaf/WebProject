@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div id="TopBar">
+      <h1>Wander Jordan</h1>
+      <hr>
+        <p>
+          <a href="index.html">Home Page</a> &nbsp;|&nbsp;
+          <a href="aboutUs.html">About Us</a> &nbsp;|&nbsp;
+          <a href="resourceHub.html">Resource Hub</a> &nbsp;|&nbsp;
+          <a href="tools.html">Interactive Tools</a> &nbsp;|&nbsp;
+          <a href="stories.html">Success Stories</a> &nbsp;|&nbsp;
+          <a href="services.html">Services &amp; Support</a> &nbsp;|&nbsp;
+          <a href="contactUs.html">Contact Us</a>
+        </p>
+        <br>
+    </div>
+
+    <h1>Contact Us</h1>
+    <div id="Intro">
+      <h2>Got a question or a suggestion?</h2>
+      <p>We are a team of four students and we would love to hear from you. Ask us about Petra, Aqaba or Wadi Rum, tell us about a mistake you found, or share an idea to make the website better.</p>
+      <p><a href="#ContactInfo">Contact information</a> &nbsp;|&nbsp;
+        <a href="#Social">Social media</a> &nbsp;|&nbsp;
+        <a href="#MessageForm">Send us a message</a></p>
+    </div>
+    <hr>
+
+    <div id="ContactInfo">
+      <h2>Contact information</h2>
+      <table border="2">
+        <caption>Reach Wander Jordan</caption>
+        <tr>
+          <th>Email</th>
+          <td><a href="mailto:wanderjordan@gmail.com">wander-jordan@gmail.com</a></td>
+        </tr>
+        <tr>
+          <th>Phone</th>
+          <td>+962 795646372</td>
+        </tr>
+        <tr>
+          <th>Location</th>
+          <td>Applied Science Private University, Amman</td>
+        </tr>
+        <tr>
+          <th>Team</th>
+          <td>Kenda, Laith, Tariq and Khaled (see <a href="aboutUs.html">About Us</a>)</td>
+        </tr>
+      </table>
+      <p>Need help planning your itinerary? Visit our <a href="services.html"><b>Services &amp; Support</b></a> page.</p>
+    </div>
+    <hr>
+
+    <div id="Social">
+      <h2>Follow us</h2>
+      <p>Follow Wander Jordan for travel ideas and updates:</p>
+      <ul>
+        <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+        <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+      </ul>
+    </div>
+    <hr>
+
+    <div id="MessageForm">
+      <h2>Send us a message</h2>
+      <p>Fill in the form below.</p>
+      <form action="/action_page.php" method="get">
+        <fieldset>
+          <legend>About you</legend>
+          <p>
+            Full name:<br>
+            <input type="text" id="fullName" name="fullName" required placeholder="Your name">
+          </p>
+          <p>
+            Email address:<br>
+            <input type="text" id="email" name="email" required placeholder="example@email.com">
+          </p>
+          <p>
+            Planned travel date:<br>
+            <input type="date" id="travelDate" name="travelDate">
+          </p>
+        </fieldset>
+        <br>
+        <fieldset>
+          <legend>Your inquiry</legend>
+          </p>
+          <p>
+            Topic:<br>
+            <select id="topic" name="topic">
+              <option value="question">General question</option>
+              <option value="feedback">Feedback about the website</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+          <p>
+          Message:<br>
+            <textarea id="message" name="message" rows="6" cols="50" required placeholder="Your message"></textarea>
+          </p>
+        </fieldset>
+        <br>
+        <input type="submit" value="Send message">
+        <input type="reset" value="Clear form">
+      </form>
+    </div>
+<hr>
+    <div id="footer">
+      <h3>Wander Jordan</h3>
+      <p>&copy; 2026 Wander Jordan. All rights reserved.</p>
+    </div>
+  </body>
+</html>
