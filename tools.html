@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Interactive Tools</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div id="TopBar">
+      <h1>Wander Jordan</h1>
+      <hr>
+      <p>
+        <a href="index.html">Home Page</a> &nbsp;|&nbsp;
+        <a href="aboutUs.html">About Us</a> &nbsp;|&nbsp;
+        <a href="resourceHub.html">Resource Hub</a> &nbsp;|&nbsp;
+        <a href="tools.html">Interactive Tools</a> &nbsp;|&nbsp;
+        <a href="stories.html">Success Stories</a> &nbsp;|&nbsp;
+        <a href="services.html">Services &amp; Support</a> &nbsp;|&nbsp;
+        <a href="contactUs.html">Contact Us</a>
+      </p>
+      <br>
+    </div>
+
+    <h1>Interactive Tools</h1>
+    <div id="Intro">
+      <h2>Choose a place or estimate a simple trip budget</h2>
+      <p>These tools are here for quick planning. The questions are not a complicated test, but they may help you decide what to look at first.</p>
+      <p><a href="#DestinationQuiz">Destination quiz</a> &nbsp;|&nbsp; <a href="#Budget">Trip budget</a></p>
+    </div>
+    <hr>
+
+    <div id="DestinationQuiz">
+      <h2>Which destination suits me?</h2>
+      <form action="tools.html" method="get">
+        <fieldset>
+          <legend>Choose your favourite kind of trip</legend>
+          <p>
+            <input type="radio" id="history" name="tripType" value="history">
+            <label for="history">History and hiking</label>
+          </p>
+          <p>
+            <input type="radio" id="sea" name="tripType" value="sea">
+            <label for="sea">Swimming and the sea</label>
+          </p>
+          <p>
+            <input type="radio" id="desert" name="tripType" value="desert">
+            <label for="desert">Camping and stargazing</label>
+          </p>
+        </fieldset>
+        <br>
+        <input type="submit" value="Show my options">
+        <input type="reset" value="Clear">
+      </form>
+      <p>For the most accurate answer, compare all three in the <a href="resourceHub.html">Resource Hub</a>.</p>
+    </div>
+    <hr>
+
+    <div id="Budget">
+      <h2>Simple trip budget form</h2>
+      <form action="tools.html" method="get">
+        <fieldset>
+          <legend>Trip details</legend>
+          <p>
+            Number of days:<br>
+            <input type="text" id="days" name="days">
+          </p>
+          <p>
+            Main destination:<br>
+            <select id="destination" name="destination">
+              <option value="petra">Petra</option>
+              <option value="aqaba">Aqaba</option>
+              <option value="wadi-rum">Wadi Rum</option>
+              <option value="all-three">All three</option>
+            </select>
+          </p>
+          <p>
+            Activities:<br>
+            <input type="checkbox" id="tour" name="activities" value="tour">
+            <label for="tour">Guided tour</label><br>
+            <input type="checkbox" id="transport" name="activities" value="transport">
+            <label for="transport">Private transport</label><br>
+            <input type="checkbox" id="camp" name="activities" value="camp">
+            <label for="camp">Desert camp</label>
+          </p>
+        </fieldset>
+        <br>
+        <input type="submit" value="Estimate budget">
+        <input type="reset" value="Clear form">
+      </form>
+    </div>
+
+    <div id="footer">
+      <h2>Wander Jordan</h2>
+      <p>A student travel guide to three of Jordan's best destinations. Built for Web-Based Programming Course, Applied Science University.</p>
+      <hr>
+      <p>&copy; 2026 Wander Jordan. All rights reserved.</p>
+    </div>
+  </body>
+</html>
